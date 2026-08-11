@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+.expo-shared/
+.expo-devices/
+web-build/
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+ios/Pods/
+ios/build/
+*.log
+npm-debug.log*
+.DS_Store
+*.tmp
+node_modules
